@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Downy — Video, audio & image downloader</title>
+<meta name="description" content="Save videos, audio and images from public links with Downy. Choose a quality, paste a link and download to your device.">
+<link rel="icon" href="/static/mark.svg"><link rel="stylesheet" href="/static/style.css">
+<script defer src="/static/scene.js"></script><script defer src="/static/app.js"></script></head>
+<body>
+<section class="sky" id="home">
+<canvas aria-hidden="true"></canvas>
+<header><a class="brand" href="#home"><img src="/static/mark.svg" alt="" width="38">Downy</a>
+<nav><a href="#home" class="active">Downloader</a><a href="#guide">How it works</a><a href="#faq">FAQ</a></nav>
+<div class="actions"><button id="theme" aria-label="Toggle theme"></button><button id="account">Sign in</button><button id="menu" aria-label="Toggle navigation" aria-expanded="false"><i data-i="menu"></i></button></div></header>
+<main>
+<h1>Save media, <em>effortlessly.</em></h1>
+<p class="lead">Download videos, audio, and images from your favorite platforms.</p>
+<form id="download">
+<div class="row"><div class="types" role="group" aria-label="Media type">
+<button type="button" data-type="video" aria-pressed="true"><i data-i="video"></i>Video</button>
+<button type="button" data-type="audio" aria-pressed="false"><i data-i="audio"></i>Audio</button>
+<button type="button" data-type="image" aria-pressed="false"><i data-i="image"></i>Image</button></div>
+<label id="quality"><i data-i="sliders"></i><span></span><i data-i="down"></i><select aria-label="Download quality"></select></label></div>
+<div class="entry"><div class="field"><i data-i="link"></i><input id="url" aria-label="Media link" placeholder="Paste a link here..." required type="url" maxlength="2048" autocomplete="off"><button type="button" id="paste"></button></div>
+<button class="primary" id="go"><i data-i="save"></i>Download</button></div>
+<div id="status" role="status" hidden><div class="row"><span id="message"></span><button type="button" id="stop">Cancel</button><a hidden id="file" download>Save file</a></div><progress max="100"></progress></div>
+</form>
+<div class="platforms"><div class="caption">Works with</div><div id="logos"></div></div>
+</main>
+<a href="#guide" class="scroll" aria-label="See how it works"><i data-i="down"></i></a>
+</section>
+<section class="info" id="guide"><h2>How it works</h2><div class="steps">
+<article><i data-i="link"></i><h3>Copy a link</h3><p>Use Share on a public post or copy the address of a media file.</p></article>
+<article><i data-i="sliders"></i><h3>Choose your format</h3><p>Select video quality, MP3 audio, or an image in its original format.</p></article>
+<article><i data-i="save"></i><h3>Save to your device</h3><p>Paste your link and select Download. When the file is ready, select Save file.</p></article></div></section>
+<section class="info" id="faq"><h2>Frequently asked questions</h2>
+<details><summary>Do I need an account?</summary>Guests can download right away. Create a profile to remember your preferred media type and quality across devices.</details>
+<details><summary>Which links work?</summary>Use public HTTPS links. Availability depends on the site, region, and formats offered. Private, protected, live, and login-only media are unsupported. Only download media you have permission to save and follow each site's terms.</details>
+<details><summary>Can I download photos from a post?</summary>Image mode saves a direct JPG, PNG, GIF, AVIF or WebP file, or the first public preview image a page shares. This may be a thumbnail. For a specific photo, paste its direct image address.</details>
+<details><summary>What happens to my downloads?</summary>Files are held temporarily for up to about 15 minutes after processing. We don't keep a download history in your profile. The file limit is 250 MiB, or 25 MiB for images.</details>
+</section><footer><a href="#home" class="brand"><img src="/static/mark.svg" width="28" alt="">Downy</a><button id="privacy">Privacy</button></footer>
+<dialog><button id="close" aria-label="Close"><i data-i="x"></i></button><div id="modal"></div></dialog>
+</body></html>
